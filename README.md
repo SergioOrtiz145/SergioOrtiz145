@@ -1,5 +1,8 @@
+<img width="1700" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/5edd3d0e-6bea-4b0f-9e15-4eb3f6de19ac" />
+
 # 💫 About Me:
-¡Hola a todos!, mi nombre es Sergio Ortiz y estoy cursando sexto semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana.<br>👯 Estoy buscando colaborar en proyectos usando lenguajes como Java, C++, JavaScript<br>🌱 Actualmente estoy aprendiendo lenguajes como Dart, Python y GO<br>
+
+Estoy cursando sexto semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana.<br>👯 Estoy buscando colaborar en proyectos usando lenguajes como Java, C++, JavaScript<br>🌱 Actualmente estoy aprendiendo lenguajes como Dart, Python y GO<br>
 
 
 ## 🌐 Socials:
